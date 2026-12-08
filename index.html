@@ -734,28 +734,31 @@
             <div id="offertformular" class="form-card">
                 <h3>Begär kostnadsfri offert</h3>
                 <p class="form-sub">Fyll i formuläret nedan så återkommer vi så snart vi kan.</p>
-                <form action="https://formsubmit.co/nphemservice@gmail.com" method="POST">
-                    <input type="hidden" name="_subject" value="Ny offertförfrågan – NP Hemservice">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="text" name="_honey" style="display:none">
+                <form action="https://web3forms.com" method="POST">
+    <input type="hidden" name="access_key" value="002fff8b-25cf-44ee-846d-b228640ab449">
+    <input type="hidden" name="subject" value="Ny offertförfrågan – NP Hemservice">
+    <input type="hidden" name="from_name" value="NP Hemservice Hemsida">
+    <input type="checkbox" name="botcheck" style="display: none;">
 
-                    <div class="form-group">
-                        <label for="namn">Namn *</label>
-                        <input type="text" id="namn" name="Namn" required placeholder="Ditt namn">
-                    </div>
+    <div style="margin-bottom: 14px; text-align: left;">
+        <label style="display:block; font-weight:700; margin-bottom:5px;">Namn *</label>
+        <input type="text" name="Namn" required placeholder="Ditt namn" style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:8px; font-family:inherit;">
+    </div>
 
-                    <div class="form-group">
-                        <label for="kontaktuppgift">Telefonnummer eller e-post *</label>
-                        <input type="text" id="kontaktuppgift" name="Kontaktuppgift" required placeholder="Hur når vi dig?">
-                    </div>
+    <div style="margin-bottom: 14px; text-align: left;">
+        <label style="display:block; font-weight:700; margin-bottom:5px;">Telefon eller e-post *</label>
+        <input type="text" name="Kontaktuppgift" required placeholder="Hur når vi dig?" style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:8px; font-family:inherit;">
+    </div>
 
-                    <div class="form-group">
-                        <label for="meddelande">Vad behöver du hjälp med? *</label>
-                        <textarea id="meddelande" name="Meddelande" rows="4" required placeholder="Beskriv kort vad du vill ha hjälp med..."></textarea>
-                    </div>
+    <div style="margin-bottom: 18px; text-align: left;">
+        <label style="display:block; font-weight:700; margin-bottom:5px;">Vad behöver du hjälp med? *</label>
+        <textarea name="Meddelande" rows="4" required placeholder="Beskriv kort vad du vill ha hjälp med..." style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:8px; font-family:inherit;"></textarea>
+    </div>
 
-                    <button type="submit" class="submit-btn">Skicka förfrågan</button>
-                </form>
+    <button type="submit" class="cta-btn cta-mail-btn" style="width:100%; background-color:#0066cc; color:#ffffff; border:none;">
+        Skicka förfrågan
+    </button>
+</form>
             </div>
         </div>
     </section>
